@@ -10,7 +10,7 @@ Two questions it answers at a glance:
 ## Latest standings
 
 <!-- LEADERBOARD_START -->
-_Tracked history: Text: 178 snapshots · WebDev: 113 snapshots · Vision: 119 snapshots_
+_Tracked history: Text: 178 snapshots · WebDev: 114 snapshots · Vision: 120 snapshots_
 
 ### Text Arena
 
@@ -37,20 +37,20 @@ Best open-weight model: `MiMo-V2.6-Pro` (xiaomi, MIT) at #14 with 1493.
 
 ### WebDev Arena
 
-Leaderboard published 2026-11-22 · change vs 2026-11-15.
+Leaderboard published 2026-11-23 · change vs 2026-11-15.
 
 | # | Δ | Model | Lab | License | Rating | 95% CI | Votes |
 |--:|:-:|-------|-----|---------|-------:|:------:|------:|
-| 1 | = | `Claude Fable 5.2 (xHigh)` | anthropic | Proprietary | 1822 | 1807–1838 | 2,124 |
-| 2 | = | `Claude Opus 5.5 (Max)` | anthropic | Proprietary | 1820 | 1810–1831 | 5,075 |
-| 3 | = | `Claude Sonnet 5.5 (xHigh)` | anthropic | Proprietary | 1772 | 1763–1782 | 6,925 |
-| 4 | = | `Gemini 4 Carbon (High)` | google | Proprietary | 1769 | 1754–1784 | 2,092 |
-| 5 | 🆕 | `Gemini 4 Neon (High)` | google | Proprietary | 1766 | 1752–1779 | 2,310 |
-| 6 | ▼1 | `GPT-6 Astra (Max)` | openai | Proprietary | 1764 | 1756–1772 | 9,495 |
-| 7 | 🆕 | `GPT-6.2 Astra (Max)` | openai | Proprietary | 1759 | 1745–1774 | 2,088 |
-| 8 | 🆕 | `GPT-6.2 Sol (Max)` | openai | Proprietary | 1755 | 1741–1769 | 2,247 |
-| 9 | ▼3 | `Qwen4-Max (xHigh)` | alibaba | Proprietary | 1752 | 1736–1768 | 1,792 |
-| 10 | ▼2 | `GPT-6.1 Sol (Max)` | openai | Proprietary | 1744 | 1735–1754 | 6,699 |
+| 1 | = | `Claude Fable 5.2 (xHigh)` | anthropic | Proprietary | 1822 | 1806–1837 | 2,159 |
+| 2 | = | `Claude Opus 5.5 (Max)` | anthropic | Proprietary | 1820 | 1810–1831 | 5,121 |
+| 3 | = | `Claude Sonnet 5.5 (xHigh)` | anthropic | Proprietary | 1773 | 1764–1782 | 6,973 |
+| 4 | = | `Gemini 4 Carbon (High)` | google | Proprietary | 1769 | 1754–1784 | 2,091 |
+| 5 | 🆕 | `Gemini 4 Neon (xHigh)` | google | Proprietary | 1765 | 1752–1779 | 2,308 |
+| 6 | ▼1 | `GPT-6 Astra (Max)` | openai | Proprietary | 1764 | 1756–1772 | 9,541 |
+| 7 | 🆕 | `GPT-6.2 Astra (Max)` | openai | Proprietary | 1761 | 1746–1775 | 2,170 |
+| 8 | 🆕 | `GPT-6.2 Sol (Max)` | openai | Proprietary | 1755 | 1741–1769 | 2,336 |
+| 9 | ▼3 | `Qwen4-Max (xHigh)` | alibaba | Proprietary | 1752 | 1737–1768 | 1,794 |
+| 10 | ▼2 | `GPT-6.1 Sol (Max)` | openai | Proprietary | 1745 | 1736–1754 | 6,737 |
 
 Best open-weight model: `Kimi K3.1 Pro (Max)` (moonshot, Kimi K3.1 Pro License) at #17 with 1683.
 
@@ -60,22 +60,22 @@ Best open-weight model: `Kimi K3.1 Pro (Max)` (moonshot, Kimi K3.1 Pro License) 
 
 ### Vision Arena
 
-Leaderboard published 2026-11-19 · change vs 2026-11-09.
+Leaderboard published 2026-11-25 · change vs 2026-11-09.
 
 | # | Δ | Model | Lab | License | Rating | 95% CI | Votes |
 |--:|:-:|-------|-----|---------|-------:|:------:|------:|
-| 1 | = | `Claude Fable 5 (High)` | anthropic | Proprietary | 1325 | 1318–1332 | 15,449 |
-| 2 | ▲1 | `Claude Fable 5.1 (Max)` | anthropic | Proprietary | 1322 | 1314–1330 | 7,185 |
-| 3 | ▼1 | `Claude Opus 5.5 (High)` | anthropic | Proprietary | 1322 | 1313–1331 | 5,903 |
-| 4 | = | `Claude Opus 4.7` | anthropic | Proprietary | 1317 | 1311–1324 | 24,930 |
-| 5 | = | `Claude Opus 5 (High)` | anthropic | Proprietary | 1317 | 1311–1324 | 19,229 |
-| 6 | = | `Gemini 3.8 Flash (High)` | google | Proprietary | 1316 | 1309–1324 | 9,782 |
-| 7 | = | `Claude Opus 4.6 (High)` | anthropic | Proprietary | 1315 | 1309–1321 | 22,067 |
-| 8 | = | `Claude Opus 4.7 (High)` | anthropic | Proprietary | 1314 | 1307–1320 | 22,530 |
-| 9 | = | `Gemini 3.7 Flash (High)` | google | Proprietary | 1314 | 1305–1322 | 6,776 |
-| 10 | 🆕 | `Claude Fable 5.2 (Max)` | anthropic | Proprietary | 1313 | 1295–1332 | 1,176 |
+| 1 | = | `Claude Fable 5 (High)` | anthropic | Proprietary | 1326 | 1319–1332 | 15,428 |
+| 2 | ▲1 | `Claude Fable 5.1 (Max)` | anthropic | Proprietary | 1321 | 1313–1329 | 7,598 |
+| 3 | ▼1 | `Claude Opus 5.5 (High)` | anthropic | Proprietary | 1321 | 1312–1330 | 6,457 |
+| 4 | = | `Claude Opus 4.7` | anthropic | Proprietary | 1318 | 1311–1324 | 25,450 |
+| 5 | = | `Claude Opus 5 (High)` | anthropic | Proprietary | 1317 | 1311–1323 | 19,202 |
+| 6 | = | `Gemini 3.8 Flash (High)` | google | Proprietary | 1316 | 1308–1323 | 10,812 |
+| 7 | = | `Claude Opus 4.6 (High)` | anthropic | Proprietary | 1315 | 1309–1321 | 22,041 |
+| 8 | ▲1 | `Gemini 3.7 Flash (High)` | google | Proprietary | 1314 | 1305–1322 | 6,769 |
+| 9 | ▼1 | `Claude Opus 4.7 (High)` | anthropic | Proprietary | 1314 | 1307–1320 | 22,504 |
+| 10 | = | `Claude Opus 4.6` | anthropic | Proprietary | 1312 | 1306–1318 | 26,527 |
 
-Best open-weight model: `GLM-5.3-Flash` (zai, MIT) at #23 with 1296.
+Best open-weight model: `GLM-5.3-Flash` (zai, MIT) at #22 with 1296.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="charts/vision-frontier-dark.png"><img alt="Vision Arena frontier race chart" src="charts/vision-frontier.png"></picture>
 
