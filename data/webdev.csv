@@ -10231,3 +10231,303 @@ date,model,organization,license,rating,rating_lower,rating_upper,votes,rank
 2026-11-23,Gemini 3.1 Flash-Lite Preview,google,Proprietary,1255.8,1248.9,1262.7,14229,148
 2026-11-23,Qwen3.5-35B-A3B,alibaba,Apache 2.0,1253.4,1235.9,1270.9,1610,149
 2026-11-23,Qwen3.5-Flash,alibaba,Proprietary,1243.5,1223.8,1263.2,1321,150
+2026-12-02,Claude Opus 5.5 (Max),anthropic,Proprietary,1817.4,1807.1,1827.6,5627,1
+2026-12-02,Claude Fable 5.2 (xHigh),anthropic,Proprietary,1816.2,1802.3,1830.1,2669,2
+2026-12-02,Claude Sonnet 5.5 (xHigh),anthropic,Proprietary,1771.5,1762.7,1780.2,7590,3
+2026-12-02,GPT-6.2 Astra (Max),openai,Proprietary,1769.8,1757.2,1782.3,2993,4
+2026-12-02,GPT-6 Astra (Max),openai,Proprietary,1763.3,1755.5,1771.1,10161,5
+2026-12-02,Gemini 4 Carbon (High),google,Proprietary,1759.7,1748.1,1771.3,3499,6
+2026-12-02,Gemini 4 Neon (xHigh),google,Proprietary,1757.2,1746.1,1768.4,3619,7
+2026-12-02,GPT-6.2 Sol (Max),openai,Proprietary,1750.8,1738.6,1763.0,3162,8
+2026-12-02,Qwen4-Max (xHigh),alibaba,Proprietary,1750.1,1735.2,1765.0,1946,9
+2026-12-02,GPT-6.1 Sol (Max),openai,Proprietary,1747.0,1738.3,1755.7,7281,10
+2026-12-02,Claude Fable 5.1 (Max),anthropic,Proprietary,1742.2,1734.8,1749.5,11365,11
+2026-12-02,Muse Wonder Full (Max),meta,Proprietary,1724.8,1710.3,1739.4,2022,12
+2026-12-02,Claude Sonnet 5.5 (High),anthropic,Proprietary,1714.0,1706.3,1721.6,9772,13
+2026-12-02,Gemini 4 Hydrogen (xHigh),google,Proprietary,1700.3,1689.0,1711.6,3295,14
+2026-12-02,Claude Opus 5 (Max),anthropic,Proprietary,1691.7,1685.6,1697.8,19329,15
+2026-12-02,GPT-6.1 Terra (Max),openai,Proprietary,1690.1,1681.2,1698.9,6225,16
+2026-12-02,GLM-5.4 (Max),zai,Proprietary,1689.7,1674.2,1705.2,1585,17
+2026-12-02,Gemini 4 Argon (High),google,Proprietary,1681.8,1673.4,1690.2,7039,18
+2026-12-02,Kimi K3.1 Pro (Max),moonshot,Kimi K3.1 Pro License,1680.7,1672.2,1689.2,6872,19
+2026-12-02,GPT-6 Sol (Max),openai,Proprietary,1672.9,1665.4,1680.5,9220,20
+2026-12-02,Qwen3.8-Max,alibaba,Proprietary,1670.6,1658.4,1682.7,3333,21
+2026-12-02,Qwen3.8-Max (0902),alibaba,Proprietary,1670.2,1664.6,1675.8,28384,22
+2026-12-02,DeepSeek-V4.1-Flash-20261017 (Max),deepseek,MIT,1660.2,1654.3,1666.2,21356,23
+2026-12-02,Kimi K3 (Max),moonshot,Kimi K3 license,1659.8,1654.3,1665.3,24097,24
+2026-12-02,Hy4,tencent,Proprietary,1656.8,1647.3,1666.2,4960,25
+2026-12-02,Claude Opus 5 (High),anthropic,Proprietary,1656.4,1651.1,1661.6,26605,26
+2026-12-02,Muse Spark 1.3 (Max),meta,Proprietary,1651.3,1644.8,1657.8,14412,27
+2026-12-02,Muse Wonder (Max),meta,Proprietary,1643.9,1635.8,1652.0,7596,28
+2026-12-02,Inkling 2 Small,thinky,Apache 2.0,1640.4,1623.0,1657.9,1237,29
+2026-12-02,Grok 4.7 (xHigh),xai,Proprietary,1640.4,1633.1,1647.7,10217,30
+2026-12-02,MiMo-V2.6-Flash,xiaomi,MIT,1638.1,1630.9,1645.2,10948,31
+2026-12-02,Hy4 preview,tencent,Apache 2.0,1631.3,1621.4,1641.1,4525,32
+2026-12-02,Claude Fable 5 (High),anthropic,Proprietary,1625.3,1619.3,1631.3,16739,33
+2026-12-02,Qwen3.8-Flash-Next,alibaba,qwen-community-1.0,1624.8,1618.2,1631.5,13362,34
+2026-12-02,MiMo-V2.6-Pro,xiaomi,MIT,1623.9,1616.9,1630.9,11356,35
+2026-12-02,GLM-5.3 (Max),zai,MIT,1622.6,1616.2,1629.1,14700,36
+2026-12-02,Muse Spark 1.3 (xHigh),meta,Proprietary,1619.4,1612.9,1625.9,13928,37
+2026-12-02,Grok 4.6 (High),xai,Proprietary,1618.4,1611.5,1625.4,12027,38
+2026-12-02,"GPT-5.6 Sol (xHigh, Codex Harness)",openai,Proprietary,1615.6,1609.9,1621.3,18660,39
+2026-12-02,GLM-5.3-Flash,zai,MIT,1612.6,1606.7,1618.5,25743,40
+2026-12-02,Ergo,amazon,Amazon Ergo Open-Weights License,1612.0,1593.1,1631.0,987,41
+2026-12-02,GLM-5.2 (Max),zai,MIT,1607.7,1601.8,1613.6,17721,42
+2026-12-02,U2 Flash,unisound,Proprietary,1607.2,1590.6,1623.7,1476,43
+2026-12-02,Claude Haiku 5.5 (High),anthropic,Proprietary,1593.6,1586.2,1600.9,9989,44
+2026-12-02,Qwen3.8-27B,alibaba,Apache 2.0,1590.0,1584.2,1595.8,23182,45
+2026-12-02,Gemini 3.7 Flash (High),google,Proprietary,1588.4,1581.9,1594.8,14404,46
+2026-12-02,MiniMax-M3.1-Flash,minimax,MiniMax Community License,1584.2,1575.8,1592.5,6921,47
+2026-12-02,Muse Ember (Max),meta,Proprietary,1584.1,1576.5,1591.6,8712,48
+2026-12-02,Gemini 3.8 Flash (High),google,Proprietary,1583.3,1577.1,1589.5,16160,49
+2026-12-02,DeepSeek-V4-Flash (High),deepseek,MIT,1582.1,1572.7,1591.5,4777,50
+2026-12-02,"DeepSeek-V4-Pro (High, 20260813)",deepseek,MIT,1581.5,1572.0,1591.1,4576,51
+2026-12-02,GPT-6 Luna (Max),openai,Proprietary,1577.9,1572.2,1583.6,33751,52
+2026-12-02,Step 5 Preview (High),stepfun,Proprietary,1571.4,1563.8,1579.1,8911,53
+2026-12-02,Mistral Large 4,mistral,Modified MIT,1571.1,1560.1,1582.1,3681,54
+2026-12-02,Inkling 2 Mini,thinky,Apache 2.0,1559.6,1545.9,1573.2,2189,55
+2026-12-02,Claude Opus 4.7 (High),anthropic,Proprietary,1557.4,1551.6,1563.2,17460,56
+2026-12-02,Claude Opus 4.7,anthropic,Proprietary,1555.7,1550.0,1561.3,17791,57
+2026-12-02,Claude Opus 4.8 (High),anthropic,Proprietary,1555.3,1549.5,1561.1,17845,58
+2026-12-02,Grok 4.5,xai,Proprietary,1552.4,1545.6,1559.1,10675,59
+2026-12-02,Claude Opus 4.6 (High),anthropic,Proprietary,1546.6,1541.0,1552.1,18946,60
+2026-12-02,Muse Spark 1.1,meta,Proprietary,1541.6,1533.9,1549.3,7764,61
+2026-12-02,Claude Sonnet 5 (High),anthropic,Proprietary,1539.8,1534.0,1545.6,16587,62
+2026-12-02,Gemini 3.6 Flash (High),google,Proprietary,1537.9,1530.3,1545.4,8423,63
+2026-12-02,Claude Opus 4.6,anthropic,Proprietary,1536.8,1531.4,1542.2,20248,64
+2026-12-02,Claude Opus 4.8,anthropic,Proprietary,1536.3,1530.5,1542.0,16783,65
+2026-12-02,Muse Spark 1.2 (xHigh),meta,Proprietary,1533.5,1519.7,1547.3,2098,66
+2026-12-02,Claude Sonnet 4.6,anthropic,Proprietary,1522.1,1516.9,1527.3,22453,67
+2026-12-02,Muse Spark Open (Max),meta,muse-model-license,1522.0,1508.3,1535.7,2183,68
+2026-12-02,"GPT-5.6 Terra (xHigh, Codex Harness)",openai,Proprietary,1520.6,1514.5,1526.6,15263,69
+2026-12-02,"GPT-5.6 Luna (xHigh, Codex Harness)",openai,Proprietary,1519.4,1512.9,1525.9,12067,70
+2026-12-02,Seed2.1 Pro Preview,bytedance,Proprietary,1517.5,1512.1,1522.9,19298,71
+2026-12-02,Qwen3.7-Max (20260517),alibaba,Proprietary,1515.7,1508.3,1523.2,8676,72
+2026-12-02,"GPT-5.5 (xHigh, Codex Harness)",openai,Proprietary,1512.3,1506.3,1518.3,15251,73
+2026-12-02,Kimi K2.6,moonshot,Modified MIT,1509.2,1501.9,1516.5,9954,74
+2026-12-02,GLM-5.1,zai,MIT,1508.3,1501.4,1515.1,10454,75
+2026-12-02,Hy3,tencent,Apache 2.0,1507.3,1499.7,1514.9,7873,76
+2026-12-02,Gemini 3.5 Flash (High),google,Proprietary,1499.8,1492.5,1507.1,9080,77
+2026-12-02,"Claude Opus 4.5 (High, 32K, 20251101)",anthropic,Proprietary,1493.8,1485.4,1502.1,10958,78
+2026-12-02,Gemini 3.5 Flash (Medium),google,Proprietary,1490.8,1484.1,1497.5,11792,79
+2026-12-02,"GPT-5.5 (High, Codex Harness)",openai,Proprietary,1486.8,1480.9,1492.8,17497,80
+2026-12-02,Spark-X2.6,synlan,Proprietary,1486.5,1467.3,1505.8,1166,81
+2026-12-02,MiniMax-M3,minimax,MiniMax Community License,1483.8,1478.4,1489.2,20798,82
+2026-12-02,Qwen3.6-Max-Preview,alibaba,Proprietary,1481.3,1468.7,1493.9,2671,83
+2026-12-02,MiMo-V2.5-Pro,xiaomi,MIT,1479.1,1473.8,1484.4,21833,84
+2026-12-02,Kimi K2.7 Code,moonshot,Modified MIT,1474.7,1465.2,1484.1,4835,85
+2026-12-02,Claude Opus 4.5 (20251101),anthropic,Proprietary,1469.0,1461.7,1476.3,13323,86
+2026-12-02,DeepSeek-V4-Pro Preview (High),deepseek,MIT,1463.8,1457.4,1470.2,12862,87
+2026-12-02,Qwen3.6-Plus,alibaba,Proprietary,1461.9,1456.2,1467.5,18163,88
+2026-12-02,"GPT-5.4 (High, Codex Harness)",openai,Proprietary,1461.7,1442.8,1480.7,1335,89
+2026-12-02,GPT-5.5 (Codex Harness),openai,Proprietary,1455.6,1449.7,1461.5,15466,90
+2026-12-02,DeepSeek-V4-Pro,deepseek,MIT,1448.7,1442.3,1455.0,13667,91
+2026-12-02,Gemini 3.1 Pro Preview,google,Proprietary,1446.5,1441.4,1451.6,23732,92
+2026-12-02,"GPT-5.4 (Medium, Codex Harness)",openai,Proprietary,1442.1,1423.7,1460.5,1361,93
+2026-12-02,Gemini 3 Pro,google,Proprietary,1441.4,1432.9,1449.9,13952,94
+2026-12-02,Gemini 3 Flash,google,Proprietary,1440.6,1431.9,1449.2,10795,95
+2026-12-02,MiMo-V2.5,xiaomi,MIT,1438.1,1432.0,1444.1,14502,96
+2026-12-02,Beam 1.0 501B A23B,reflection,Apache 2.0,1437.2,1423.5,1451.0,2451,97
+2026-12-02,Kimi K2.5 (Thinking),moonshot,Modified MIT,1436.6,1431.3,1441.9,19713,98
+2026-12-02,GLM-4.7,zai,MIT,1436.0,1423.9,1448.0,3986,99
+2026-12-02,GLM-5,zai,MIT,1435.0,1426.8,1443.2,7416,100
+2026-12-02,MiMo-V2-Pro,xiaomi,Proprietary,1434.8,1426.6,1443.0,7171,101
+2026-12-02,Gemini 3.5 Flash-Lite,google,Proprietary,1434.4,1392.9,1475.8,229,102
+2026-12-02,DeepSeek-V4-Flash Preview (High),deepseek,MIT,1431.0,1424.0,1438.0,9904,103
+2026-12-02,GPT-5.2,openai,Proprietary,1419.2,1396.6,1441.9,1074,104
+2026-12-02,GPT-5 (Medium),openai,Proprietary,1417.7,1402.1,1433.3,3073,105
+2026-12-02,Inkling,thinky,Apache 2.0,1414.2,1408.2,1420.2,16972,106
+2026-12-02,Inkling-Small,thinky,Apache 2.0,1407.7,1398.5,1416.9,5152,107
+2026-12-02,GPT-5.3-Codex (Codex Harness),openai,Proprietary,1406.3,1392.6,1420.0,2632,108
+2026-12-02,Kimi K2.5 (Instant),moonshot,Modified MIT,1405.6,1393.4,1417.7,3239,109
+2026-12-02,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),nvidia,OpenMDW-1.1,1402.0,1392.5,1411.5,7217,110
+2026-12-02,Qwen3.5-397B-A17B,alibaba,Apache 2.0,1400.1,1395.0,1405.3,20752,111
+2026-12-02,GPT-5.4,openai,Proprietary,1399.2,1389.3,1409.1,4600,112
+2026-12-02,MiniMax-M2.7,minimax,Modified MIT,1398.3,1392.5,1404.1,15622,113
+2026-12-02,GPT-5.4 mini (High),openai,Proprietary,1398.0,1391.4,1404.5,11753,114
+2026-12-02,GPT-5.1 (Medium),openai,Proprietary,1397.4,1385.8,1409.0,4880,115
+2026-12-02,"Claude Sonnet 4.5 (High, 32K, 20250929)",anthropic,Proprietary,1394.0,1386.2,1401.8,13147,116
+2026-12-02,Claude Opus 4.1 (20250805),anthropic,Proprietary,1390.6,1379.8,1401.4,6879,117
+2026-12-02,MiniMax-M2.5,minimax,Modified MIT,1386.0,1377.6,1394.3,7594,118
+2026-12-02,Claude Sonnet 4.5 (20250929),anthropic,Proprietary,1385.0,1377.7,1392.4,15625,119
+2026-12-02,Gemini 3 Flash (Minimal),google,Proprietary,1384.6,1379.3,1389.9,21882,120
+2026-12-02,MiniMax-M2.1 Preview,minimax,MIT,1384.0,1374.4,1393.6,7598,121
+2026-12-02,"Grok 4.20 Beta (Reasoning, 0309)",xai,Proprietary,1376.5,1370.3,1382.6,15210,122
+2026-12-02,Gemma 4 31B,google,Apache 2.0,1370.9,1364.9,1376.9,16438,123
+2026-12-02,GPT-5.3-Codex (Codex Harness),openai,Proprietary,1370.6,1359.3,1382.0,3644,124
+2026-12-02,Solar Pro 4,upstage,Proprietary,1369.2,1358.7,1379.7,4445,125
+2026-12-02,DeepSeek-V3.2 (Thinking),deepseek,MIT,1362.6,1353.5,1371.8,6873,126
+2026-12-02,Qwen3.5-122B-A10B,alibaba,Apache 2.0,1360.5,1352.8,1368.2,8196,127
+2026-12-02,Hy3 preview,tencent,tencent-hunyuan-community,1358.6,1341.1,1376.1,1421,128
+2026-12-02,Gemma 4 26B A4B,google,Apache 2.0,1358.2,1341.2,1375.2,1485,129
+2026-12-02,Grok 4.3,xai,Proprietary,1357.6,1351.4,1363.9,14591,130
+2026-12-02,Qwen3.5-27B,alibaba,Apache 2.0,1357.5,1349.5,1365.6,7738,131
+2026-12-02,Muse Glimmer,meta,Apache-2.0,1352.5,1336.7,1368.3,1610,132
+2026-12-02,Laguna M.1,poolside,Apache 2.0,1350.7,1341.3,1360.1,5258,133
+2026-12-02,GPT-5.1,openai,Proprietary,1342.4,1333.9,1351.0,10621,134
+2026-12-02,GLM-4.6,zai,MIT,1342.2,1331.4,1353.1,6716,135
+2026-12-02,GPT-5.2-Codex,openai,Proprietary,1338.9,1329.9,1347.9,6663,136
+2026-12-02,GPT-5.1-Codex,openai,Proprietary,1338.2,1326.6,1349.9,4965,137
+2026-12-02,MiMo-V2-Flash (Non-Thinking),xiaomi,MIT,1331.8,1322.0,1341.6,5641,138
+2026-12-02,Claude Haiku 4.5 (20251001),anthropic,Proprietary,1330.2,1325.2,1335.2,28652,139
+2026-12-02,DeepSeek-V3.2,deepseek,MIT,1325.9,1317.9,1333.9,9313,140
+2026-12-02,Kimi K2 Thinking Turbo,moonshot,Modified MIT,1322.2,1314.7,1329.7,13002,141
+2026-12-02,Laguna XS.2,poolside,Apache 2.0,1303.6,1292.8,1314.3,4126,142
+2026-12-02,MiniMax-M2,minimax,Apache 2.0,1299.2,1288.2,1310.2,6656,143
+2026-12-02,MiMo-V2-Flash (Thinking),xiaomi,MIT,1291.0,1274.5,1307.5,1665,144
+2026-12-02,Qwen3-Coder-480B-A35B-Instruct,alibaba,Apache 2.0,1274.6,1266.7,1282.4,12626,145
+2026-12-02,DeepSeek-V3.2-Exp,deepseek,MIT,1272.0,1258.4,1285.6,3935,146
+2026-12-02,Mistral Medium 3.5,mistral,Modified MIT,1262.8,1247.9,1277.7,2268,147
+2026-12-02,KAT-Coder-Pro V1,kwaikat,Proprietary,1257.2,1237.6,1276.7,1495,148
+2026-12-02,Gemini 3.1 Flash-Lite Preview,google,Proprietary,1255.9,1249.0,1262.8,14204,149
+2026-12-02,Qwen3.5-35B-A3B,alibaba,Apache 2.0,1253.5,1236.0,1271.0,1610,150
+2026-12-04,Claude Opus 5.5 (Max),anthropic,Proprietary,1817.9,1807.8,1828.1,5737,1
+2026-12-04,Claude Fable 5.2 (xHigh),anthropic,Proprietary,1817.9,1804.2,1831.7,2712,2
+2026-12-04,Claude Sonnet 5.5 (xHigh),anthropic,Proprietary,1772.2,1763.5,1781.0,7715,3
+2026-12-04,GPT-6.2 Astra (Max),openai,Proprietary,1771.3,1759.0,1783.5,3167,4
+2026-12-04,GPT-6 Astra (Max),openai,Proprietary,1763.2,1755.4,1771.0,10294,5
+2026-12-04,Gemini 4 Carbon (High),google,Proprietary,1759.2,1748.1,1770.4,3931,6
+2026-12-04,Gemini 4 Neon (xHigh),google,Proprietary,1758.6,1747.5,1769.6,3678,7
+2026-12-04,GPT-6.2 Sol (Max),openai,Proprietary,1752.3,1740.3,1764.4,3230,8
+2026-12-04,Qwen4-Max (xHigh),alibaba,Proprietary,1748.9,1734.2,1763.5,2002,9
+2026-12-04,GPT-6.1 Sol (Max),openai,Proprietary,1747.0,1738.3,1755.7,7341,10
+2026-12-04,Claude Fable 5.1 (Max),anthropic,Proprietary,1742.0,1734.7,1749.4,11391,11
+2026-12-04,Muse Wonder Full (Max),meta,Proprietary,1723.5,1709.0,1738.0,2019,12
+2026-12-04,Claude Sonnet 5.5 (High),anthropic,Proprietary,1713.2,1705.6,1720.9,9812,13
+2026-12-04,Gemini 4 Hydrogen (xHigh),google,Proprietary,1700.7,1689.5,1711.9,3358,14
+2026-12-04,Claude Opus 5 (Max),anthropic,Proprietary,1691.6,1685.5,1697.7,19298,15
+2026-12-04,GLM-5.4 (Max),zai,Proprietary,1691.1,1675.6,1706.5,1601,16
+2026-12-04,GPT-6.1 Terra (Max),openai,Proprietary,1690.5,1681.7,1699.3,6282,17
+2026-12-04,Gemini 4 Argon (High),google,Proprietary,1680.8,1672.4,1689.1,7076,18
+2026-12-04,Kimi K3.1 Pro (Max),moonshot,Kimi K3.1 Pro License,1680.7,1672.3,1689.2,6921,19
+2026-12-04,GPT-6 Sol (Max),openai,Proprietary,1674.0,1666.5,1681.5,9279,20
+2026-12-04,Qwen3.8-Max,alibaba,Proprietary,1670.5,1658.4,1682.7,3334,21
+2026-12-04,Qwen3.8-Max (0902),alibaba,Proprietary,1670.0,1664.4,1675.6,28489,22
+2026-12-04,DeepSeek-V4.1-Flash-20261017 (Max),deepseek,MIT,1660.4,1654.4,1666.3,21418,23
+2026-12-04,Kimi K3 (Max),moonshot,Kimi K3 license,1659.7,1654.2,1665.2,24131,24
+2026-12-04,Hy4,tencent,Proprietary,1657.0,1647.5,1666.4,5012,25
+2026-12-04,Claude Opus 5 (High),anthropic,Proprietary,1656.4,1651.1,1661.6,26544,26
+2026-12-04,Muse Spark 1.3 (Max),meta,Proprietary,1651.2,1644.7,1657.6,14450,27
+2026-12-04,Muse Wonder (Max),meta,Proprietary,1644.5,1636.5,1652.5,7659,28
+2026-12-04,Grok 4.7 (xHigh),xai,Proprietary,1640.7,1633.4,1647.9,10240,29
+2026-12-04,Inkling 2 Small,thinky,Apache 2.0,1639.9,1622.4,1657.4,1231,30
+2026-12-04,MiMo-V2.6-Flash,xiaomi,MIT,1637.7,1630.6,1644.8,10979,31
+2026-12-04,Hy4 preview,tencent,Apache 2.0,1631.3,1621.4,1641.1,4523,32
+2026-12-04,Qwen3.8-Flash-Next,alibaba,qwen-community-1.0,1625.2,1618.6,1631.8,13404,33
+2026-12-04,Claude Fable 5 (High),anthropic,Proprietary,1624.9,1618.9,1630.9,16711,34
+2026-12-04,MiMo-V2.6-Pro,xiaomi,MIT,1624.4,1617.4,1631.4,11403,35
+2026-12-04,GLM-5.3 (Max),zai,MIT,1622.5,1616.1,1628.9,14735,36
+2026-12-04,Muse Spark 1.3 (xHigh),meta,Proprietary,1619.4,1612.9,1625.9,13972,37
+2026-12-04,Grok 4.6 (High),xai,Proprietary,1618.7,1611.7,1625.6,12002,38
+2026-12-04,Ergo,amazon,Amazon Ergo Open-Weights License,1617.1,1599.4,1634.8,1152,39
+2026-12-04,"GPT-5.6 Sol (xHigh, Codex Harness)",openai,Proprietary,1615.8,1610.1,1621.5,18615,40
+2026-12-04,Ernie 5.5 Flash Preview,baidu,Apache 2.0,1613.0,1596.1,1629.8,1374,41
+2026-12-04,GLM-5.3-Flash,zai,MIT,1612.5,1606.6,1618.5,25761,42
+2026-12-04,GLM-5.2 (Max),zai,MIT,1607.7,1601.8,1613.6,17693,43
+2026-12-04,U2 Flash,unisound,Proprietary,1606.0,1589.4,1622.6,1472,44
+2026-12-04,Claude Haiku 5.5 (High),anthropic,Proprietary,1593.4,1586.1,1600.7,10052,45
+2026-12-04,Qwen3.8-27B,alibaba,Apache 2.0,1590.1,1584.3,1595.9,23233,46
+2026-12-04,Gemini 3.7 Flash (High),google,Proprietary,1588.5,1582.0,1595.0,14364,47
+2026-12-04,Muse Ember (Max),meta,Proprietary,1584.5,1576.9,1592.0,8816,48
+2026-12-04,MiniMax-M3.1-Flash,minimax,MiniMax Community License,1584.4,1576.1,1592.7,6981,49
+2026-12-04,Gemini 3.8 Flash (High),google,Proprietary,1584.1,1577.9,1590.3,16189,50
+2026-12-04,DeepSeek-V4-Flash (High),deepseek,MIT,1582.1,1572.7,1591.6,4777,51
+2026-12-04,"DeepSeek-V4-Pro (High, 20260813)",deepseek,MIT,1581.2,1571.7,1590.8,4570,52
+2026-12-04,GPT-6 Luna (Max),openai,Proprietary,1577.6,1571.9,1583.3,33725,53
+2026-12-04,Step 5 Preview (High),stepfun,Proprietary,1571.6,1564.0,1579.2,8962,54
+2026-12-04,Mistral Large 4,mistral,Modified MIT,1569.9,1559.0,1580.8,3727,55
+2026-12-04,Qwen4-35B-A3B,alibaba,Apache 2.0,1563.2,1543.9,1582.5,1017,56
+2026-12-04,Inkling 2 Mini,thinky,Apache 2.0,1560.0,1546.6,1573.4,2261,57
+2026-12-04,Claude Opus 4.7 (High),anthropic,Proprietary,1557.5,1551.7,1563.3,17423,58
+2026-12-04,Claude Opus 4.7,anthropic,Proprietary,1555.5,1549.9,1561.2,17764,59
+2026-12-04,Claude Opus 4.8 (High),anthropic,Proprietary,1555.3,1549.5,1561.1,17801,60
+2026-12-04,Grok 4.5,xai,Proprietary,1552.3,1545.5,1559.0,10667,61
+2026-12-04,Claude Opus 4.6 (High),anthropic,Proprietary,1546.5,1541.0,1552.1,18914,62
+2026-12-04,Muse Spark 1.1,meta,Proprietary,1541.6,1533.9,1549.3,7750,63
+2026-12-04,Claude Sonnet 5 (High),anthropic,Proprietary,1539.7,1533.9,1545.6,16554,64
+2026-12-04,Gemini 3.6 Flash (High),google,Proprietary,1537.8,1530.2,1545.4,8414,65
+2026-12-04,Claude Opus 4.6,anthropic,Proprietary,1536.7,1531.3,1542.1,20201,66
+2026-12-04,Claude Opus 4.8,anthropic,Proprietary,1536.4,1530.6,1542.1,16760,67
+2026-12-04,Muse Spark 1.2 (xHigh),meta,Proprietary,1533.4,1519.6,1547.3,2094,68
+2026-12-04,Claude Sonnet 4.6,anthropic,Proprietary,1522.2,1517.0,1527.4,22388,69
+2026-12-04,Muse Spark Open (Max),meta,muse-model-license,1522.1,1508.4,1535.8,2181,70
+2026-12-04,"GPT-5.6 Terra (xHigh, Codex Harness)",openai,Proprietary,1520.4,1514.3,1526.5,15221,71
+2026-12-04,"GPT-5.6 Luna (xHigh, Codex Harness)",openai,Proprietary,1519.5,1513.1,1526.0,12048,72
+2026-12-04,Seed2.1 Pro Preview,bytedance,Proprietary,1517.6,1512.2,1523.0,19339,73
+2026-12-04,Qwen3.7-Max (20260517),alibaba,Proprietary,1515.7,1508.3,1523.2,8676,74
+2026-12-04,"GPT-5.5 (xHigh, Codex Harness)",openai,Proprietary,1512.4,1506.3,1518.4,15218,75
+2026-12-04,Kimi K2.6,moonshot,Modified MIT,1509.0,1501.7,1516.3,9954,76
+2026-12-04,GLM-5.1,zai,MIT,1508.1,1501.3,1515.0,10441,77
+2026-12-04,Hy3,tencent,Apache 2.0,1507.6,1500.0,1515.2,7868,78
+2026-12-04,Gemini 3.5 Flash (High),google,Proprietary,1499.7,1492.4,1507.0,9067,79
+2026-12-04,"Claude Opus 4.5 (High, 32K, 20251101)",anthropic,Proprietary,1493.5,1485.1,1501.8,10943,80
+2026-12-04,Gemini 3.5 Flash (Medium),google,Proprietary,1490.6,1483.9,1497.3,11776,81
+2026-12-04,"GPT-5.5 (High, Codex Harness)",openai,Proprietary,1486.8,1480.8,1492.7,17458,82
+2026-12-04,Spark-X2.6,synlan,Proprietary,1486.6,1467.4,1505.8,1168,83
+2026-12-04,MiniMax-M3,minimax,MiniMax Community License,1483.9,1478.5,1489.3,20785,84
+2026-12-04,Qwen3.6-Max-Preview,alibaba,Proprietary,1481.7,1469.1,1494.3,2666,85
+2026-12-04,MiMo-V2.5-Pro,xiaomi,MIT,1479.2,1473.9,1484.5,21823,86
+2026-12-04,Kimi K2.7 Code,moonshot,Modified MIT,1474.8,1465.3,1484.3,4834,87
+2026-12-04,Claude Opus 4.5 (20251101),anthropic,Proprietary,1468.7,1461.4,1476.0,13304,88
+2026-12-04,DeepSeek-V4-Pro Preview (High),deepseek,MIT,1463.7,1457.3,1470.1,12861,89
+2026-12-04,Qwen3.6-Plus,alibaba,Proprietary,1462.1,1456.4,1467.7,18148,90
+2026-12-04,"GPT-5.4 (High, Codex Harness)",openai,Proprietary,1461.6,1442.7,1480.6,1335,91
+2026-12-04,GPT-5.5 (Codex Harness),openai,Proprietary,1455.5,1449.5,1461.4,15443,92
+2026-12-04,DeepSeek-V4-Pro,deepseek,MIT,1448.7,1442.3,1455.1,13657,93
+2026-12-04,Gemini 3.1 Pro Preview,google,Proprietary,1446.7,1441.6,1451.8,23680,94
+2026-12-04,"GPT-5.4 (Medium, Codex Harness)",openai,Proprietary,1442.1,1423.7,1460.6,1360,95
+2026-12-04,Gemini 3 Pro,google,Proprietary,1441.2,1432.7,1449.8,13936,96
+2026-12-04,Gemini 3 Flash,google,Proprietary,1440.2,1431.6,1448.9,10781,97
+2026-12-04,MiMo-V2.5,xiaomi,MIT,1438.0,1431.9,1444.1,14499,98
+2026-12-04,Beam 1.0 501B A23B,reflection,Apache 2.0,1437.2,1423.4,1451.0,2449,99
+2026-12-04,Kimi K2.5 (Thinking),moonshot,Modified MIT,1436.5,1431.3,1441.8,19698,100
+2026-12-04,GLM-4.7,zai,MIT,1435.8,1423.8,1447.9,3980,101
+2026-12-04,GLM-5,zai,MIT,1435.0,1426.8,1443.2,7410,102
+2026-12-04,MiMo-V2-Pro,xiaomi,Proprietary,1434.7,1426.5,1442.9,7152,103
+2026-12-04,Gemini 3.5 Flash-Lite,google,Proprietary,1434.4,1392.9,1475.8,229,104
+2026-12-04,DeepSeek-V4-Flash Preview (High),deepseek,MIT,1431.0,1424.0,1438.1,9907,105
+2026-12-04,GPT-5.2,openai,Proprietary,1419.0,1396.4,1441.7,1074,106
+2026-12-04,GPT-5 (Medium),openai,Proprietary,1417.4,1401.8,1433.0,3073,107
+2026-12-04,Inkling,thinky,Apache 2.0,1414.2,1408.2,1420.2,16947,108
+2026-12-04,Inkling-Small,thinky,Apache 2.0,1407.8,1398.6,1417.0,5147,109
+2026-12-04,GPT-5.3-Codex (Codex Harness),openai,Proprietary,1406.2,1392.5,1419.9,2632,110
+2026-12-04,Kimi K2.5 (Instant),moonshot,Modified MIT,1405.2,1393.0,1417.3,3236,111
+2026-12-04,NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4),nvidia,OpenMDW-1.1,1402.2,1392.8,1411.7,7269,112
+2026-12-04,Qwen3.5-397B-A17B,alibaba,Apache 2.0,1400.2,1395.0,1405.4,20707,113
+2026-12-04,GPT-5.4,openai,Proprietary,1399.0,1389.1,1408.9,4583,114
+2026-12-04,MiniMax-M2.7,minimax,Modified MIT,1398.4,1392.5,1404.2,15610,115
+2026-12-04,GPT-5.4 mini (High),openai,Proprietary,1398.1,1391.5,1404.7,11710,116
+2026-12-04,GPT-5.1 (Medium),openai,Proprietary,1397.2,1385.6,1408.9,4874,117
+2026-12-04,"Claude Sonnet 4.5 (High, 32K, 20250929)",anthropic,Proprietary,1393.8,1386.0,1401.6,13138,118
+2026-12-04,Claude Opus 4.1 (20250805),anthropic,Proprietary,1390.5,1379.7,1401.3,6874,119
+2026-12-04,MiniMax-M2.5,minimax,Modified MIT,1386.0,1377.6,1394.4,7572,120
+2026-12-04,Claude Sonnet 4.5 (20250929),anthropic,Proprietary,1384.8,1377.4,1392.1,15597,121
+2026-12-04,Gemini 3 Flash (Minimal),google,Proprietary,1384.5,1379.2,1389.8,21832,122
+2026-12-04,MiniMax-M2.1 Preview,minimax,MIT,1384.0,1374.4,1393.6,7588,123
+2026-12-04,"Grok 4.20 Beta (Reasoning, 0309)",xai,Proprietary,1376.5,1370.4,1382.7,15165,124
+2026-12-04,Gemma 4 31B,google,Apache 2.0,1371.0,1365.1,1377.0,16417,125
+2026-12-04,GPT-5.3-Codex (Codex Harness),openai,Proprietary,1370.9,1359.6,1382.3,3627,126
+2026-12-04,Solar Pro 4,upstage,Proprietary,1369.1,1358.6,1379.6,4440,127
+2026-12-04,DeepSeek-V3.2 (Thinking),deepseek,MIT,1362.4,1353.3,1371.6,6858,128
+2026-12-04,Qwen3.5-122B-A10B,alibaba,Apache 2.0,1360.4,1352.7,1368.1,8171,129
+2026-12-04,Hy3 preview,tencent,tencent-hunyuan-community,1358.5,1341.0,1376.0,1421,130
+2026-12-04,Gemma 4 26B A4B,google,Apache 2.0,1357.8,1340.8,1374.8,1484,131
+2026-12-04,Grok 4.3,xai,Proprietary,1357.5,1351.2,1363.8,14570,132
+2026-12-04,Qwen3.5-27B,alibaba,Apache 2.0,1357.4,1349.3,1365.4,7712,133
+2026-12-04,Muse Glimmer,meta,Apache-2.0,1352.6,1336.8,1368.4,1609,134
+2026-12-04,Laguna M.1,poolside,Apache 2.0,1350.6,1341.2,1359.9,5249,135
+2026-12-04,GPT-5.1,openai,Proprietary,1342.3,1333.7,1350.8,10615,136
+2026-12-04,GLM-4.6,zai,MIT,1342.0,1331.1,1352.9,6712,137
+2026-12-04,GPT-5.2-Codex,openai,Proprietary,1339.0,1329.9,1348.0,6657,138
+2026-12-04,GPT-5.1-Codex,openai,Proprietary,1338.3,1326.6,1349.9,4959,139
+2026-12-04,MiMo-V2-Flash (Non-Thinking),xiaomi,MIT,1331.3,1321.5,1341.2,5628,140
+2026-12-04,Claude Haiku 4.5 (20251001),anthropic,Proprietary,1329.9,1324.9,1334.9,28598,141
+2026-12-04,DeepSeek-V3.2,deepseek,MIT,1325.5,1317.4,1333.5,9300,142
+2026-12-04,Kimi K2 Thinking Turbo,moonshot,Modified MIT,1321.8,1314.3,1329.3,12976,143
+2026-12-04,Laguna XS.2,poolside,Apache 2.0,1303.0,1292.2,1313.8,4111,144
+2026-12-04,MiniMax-M2,minimax,Apache 2.0,1298.8,1287.8,1309.9,6648,145
+2026-12-04,MiMo-V2-Flash (Thinking),xiaomi,MIT,1290.8,1274.3,1307.3,1665,146
+2026-12-04,Qwen3-Coder-480B-A35B-Instruct,alibaba,Apache 2.0,1274.7,1266.8,1282.5,12614,147
+2026-12-04,DeepSeek-V3.2-Exp,deepseek,MIT,1271.7,1258.1,1285.3,3935,148
+2026-12-04,Mistral Medium 3.5,mistral,Modified MIT,1262.9,1248.0,1277.9,2262,149
+2026-12-04,KAT-Coder-Pro V1,kwaikat,Proprietary,1257.0,1237.4,1276.5,1495,150
