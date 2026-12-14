@@ -10,7 +10,7 @@ Two questions it answers at a glance:
 ## Latest standings
 
 <!-- LEADERBOARD_START -->
-_Tracked history: Text: 178 snapshots · WebDev: 116 snapshots · Vision: 120 snapshots_
+_Tracked history: Text: 178 snapshots · WebDev: 119 snapshots · Vision: 120 snapshots_
 
 ### Text Arena
 
@@ -37,22 +37,22 @@ Best open-weight model: `MiMo-V2.6-Pro` (xiaomi, MIT) at #14 with 1493.
 
 ### WebDev Arena
 
-Leaderboard published 2026-12-04 · change vs 2026-11-23.
+Leaderboard published 2026-12-13 · change vs 2026-12-04.
 
 | # | Δ | Model | Lab | License | Rating | 95% CI | Votes |
 |--:|:-:|-------|-----|---------|-------:|:------:|------:|
-| 1 | ▲1 | `Claude Opus 5.5 (Max)` | anthropic | Proprietary | 1818 | 1808–1828 | 5,737 |
-| 2 | ▼1 | `Claude Fable 5.2 (xHigh)` | anthropic | Proprietary | 1818 | 1804–1832 | 2,712 |
-| 3 | = | `Claude Sonnet 5.5 (xHigh)` | anthropic | Proprietary | 1772 | 1764–1781 | 7,715 |
-| 4 | ▲3 | `GPT-6.2 Astra (Max)` | openai | Proprietary | 1771 | 1759–1784 | 3,167 |
-| 5 | ▲1 | `GPT-6 Astra (Max)` | openai | Proprietary | 1763 | 1755–1771 | 10,294 |
-| 6 | ▼2 | `Gemini 4 Carbon (High)` | google | Proprietary | 1759 | 1748–1770 | 3,931 |
-| 7 | ▼2 | `Gemini 4 Neon (xHigh)` | google | Proprietary | 1759 | 1748–1770 | 3,678 |
-| 8 | = | `GPT-6.2 Sol (Max)` | openai | Proprietary | 1752 | 1740–1764 | 3,230 |
-| 9 | = | `Qwen4-Max (xHigh)` | alibaba | Proprietary | 1749 | 1734–1764 | 2,002 |
-| 10 | = | `GPT-6.1 Sol (Max)` | openai | Proprietary | 1747 | 1738–1756 | 7,341 |
+| 1 | 🆕 | `GPT-6.3 Astra (Max)` | openai | Proprietary | 1951 | 1930–1973 | 1,576 |
+| 2 | ▼1 | `Claude Opus 5.5 (Max)` | anthropic | Proprietary | 1818 | 1808–1827 | 6,292 |
+| 3 | ▼1 | `Claude Fable 5.2 (xHigh)` | anthropic | Proprietary | 1817 | 1804–1829 | 3,259 |
+| 4 | = | `GPT-6.2 Astra (Max)` | openai | Proprietary | 1774 | 1763–1785 | 4,001 |
+| 5 | ▼2 | `Claude Sonnet 5.5 (xHigh)` | anthropic | Proprietary | 1771 | 1763–1779 | 8,432 |
+| 6 | ▼1 | `GPT-6 Astra (Max)` | openai | Proprietary | 1765 | 1758–1773 | 10,981 |
+| 7 | ▼1 | `Gemini 4 Carbon (High)` | google | Proprietary | 1759 | 1749–1769 | 4,719 |
+| 8 | ▼1 | `Gemini 4 Neon (xHigh)` | google | Proprietary | 1757 | 1747–1767 | 4,572 |
+| 9 | ▼1 | `GPT-6.2 Sol (Max)` | openai | Proprietary | 1754 | 1743–1765 | 4,016 |
+| 10 | = | `GPT-6.1 Sol (Max)` | openai | Proprietary | 1749 | 1741–1757 | 8,041 |
 
-Best open-weight model: `Kimi K3.1 Pro (Max)` (moonshot, Kimi K3.1 Pro License) at #19 with 1681.
+Best open-weight model: `MiniMax-M4` (minimax, MiniMax Community License) at #13 with 1733.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="charts/webdev-frontier-dark.png"><img alt="WebDev Arena frontier race chart" src="charts/webdev-frontier.png"></picture>
 
