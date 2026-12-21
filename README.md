@@ -10,26 +10,26 @@ Two questions it answers at a glance:
 ## Latest standings
 
 <!-- LEADERBOARD_START -->
-_Tracked history: Text: 178 snapshots · WebDev: 119 snapshots · Vision: 120 snapshots_
+_Tracked history: Text: 180 snapshots · WebDev: 121 snapshots · Vision: 120 snapshots_
 
 ### Text Arena
 
-Leaderboard published 2026-11-22 · change vs 2026-11-11.
+Leaderboard published 2026-12-18 · change vs 2026-11-22.
 
 | # | Δ | Model | Lab | License | Rating | 95% CI | Votes |
 |--:|:-:|-------|-----|---------|-------:|:------:|------:|
-| 1 | = | `Gemini 4 Carbon (High)` | google | Proprietary | 1539 | 1529–1548 | 4,255 |
-| 2 | = | `Gemini 4 Argon (High)` | google | Proprietary | 1528 | 1523–1533 | 28,856 |
-| 3 | 🆕 | `Gemini 4 Neon (High)` | google | Proprietary | 1523 | 1514–1531 | 5,611 |
-| 4 | ▼1 | `Claude Opus 5.5 (High)` | anthropic | Proprietary | 1514 | 1508–1520 | 18,959 |
-| 5 | ▼1 | `Claude Fable 5.1 (Max)` | anthropic | Proprietary | 1512 | 1506–1517 | 22,920 |
-| 6 | ▼1 | `Claude Opus 5 (Max)` | anthropic | Proprietary | 1506 | 1502–1511 | 35,495 |
-| 7 | ▼1 | `Muse Wonder (Max)` | meta | Proprietary | 1504 | 1498–1509 | 17,102 |
-| 8 | ▼1 | `Claude Opus 5 (High)` | anthropic | Proprietary | 1502 | 1499–1506 | 73,350 |
-| 9 | ▼1 | `Gemini 4 Hydrogen (High)` | google | Proprietary | 1502 | 1493–1511 | 4,737 |
-| 10 | ▼1 | `Claude Opus 4.6 (High)` | anthropic | Proprietary | 1502 | 1498–1505 | 84,109 |
+| 1 | 🆕 | `GPT-6.3 Astra (Max)` | openai | Proprietary | 1545 | 1534–1556 | 4,143 |
+| 2 | ▼1 | `Gemini 4 Carbon (High)` | google | Proprietary | 1537 | 1531–1544 | 12,069 |
+| 3 | ▼1 | `Gemini 4 Argon (High)` | google | Proprietary | 1531 | 1526–1535 | 44,564 |
+| 4 | 🆕 | `Gemini 4 Neon (xHigh)` | google | Proprietary | 1524 | 1517–1530 | 13,829 |
+| 5 | ▼1 | `Claude Opus 5.5 (High)` | anthropic | Proprietary | 1511 | 1506–1516 | 24,236 |
+| 6 | ▼1 | `Claude Fable 5.1 (Max)` | anthropic | Proprietary | 1511 | 1506–1516 | 27,156 |
+| 7 | ▼1 | `Claude Opus 5 (Max)` | anthropic | Proprietary | 1506 | 1502–1511 | 35,311 |
+| 8 | 🆕 | `Gemini 4 Hydrogen (xHigh)` | google | Proprietary | 1506 | 1500–1512 | 12,936 |
+| 9 | ▼2 | `Muse Wonder (Max)` | meta | Proprietary | 1505 | 1500–1510 | 24,740 |
+| 10 | 🆕 | `Gemini Helium (xHigh)` | google | Proprietary | 1503 | 1493–1512 | 5,582 |
 
-Best open-weight model: `MiMo-V2.6-Pro` (xiaomi, MIT) at #14 with 1493.
+Best open-weight model: `MiMo-V2.6-Pro` (xiaomi, MIT) at #16 with 1492.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="charts/text-frontier-dark.png"><img alt="Text Arena frontier race chart" src="charts/text-frontier.png"></picture>
 
@@ -37,22 +37,22 @@ Best open-weight model: `MiMo-V2.6-Pro` (xiaomi, MIT) at #14 with 1493.
 
 ### WebDev Arena
 
-Leaderboard published 2026-12-13 · change vs 2026-12-04.
+Leaderboard published 2026-12-18 · change vs 2026-12-10.
 
 | # | Δ | Model | Lab | License | Rating | 95% CI | Votes |
 |--:|:-:|-------|-----|---------|-------:|:------:|------:|
-| 1 | 🆕 | `GPT-6.3 Astra (Max)` | openai | Proprietary | 1951 | 1930–1973 | 1,576 |
-| 2 | ▼1 | `Claude Opus 5.5 (Max)` | anthropic | Proprietary | 1818 | 1808–1827 | 6,292 |
-| 3 | ▼1 | `Claude Fable 5.2 (xHigh)` | anthropic | Proprietary | 1817 | 1804–1829 | 3,259 |
-| 4 | = | `GPT-6.2 Astra (Max)` | openai | Proprietary | 1774 | 1763–1785 | 4,001 |
-| 5 | ▼2 | `Claude Sonnet 5.5 (xHigh)` | anthropic | Proprietary | 1771 | 1763–1779 | 8,432 |
-| 6 | ▼1 | `GPT-6 Astra (Max)` | openai | Proprietary | 1765 | 1758–1773 | 10,981 |
-| 7 | ▼1 | `Gemini 4 Carbon (High)` | google | Proprietary | 1759 | 1749–1769 | 4,719 |
-| 8 | ▼1 | `Gemini 4 Neon (xHigh)` | google | Proprietary | 1757 | 1747–1767 | 4,572 |
-| 9 | ▼1 | `GPT-6.2 Sol (Max)` | openai | Proprietary | 1754 | 1743–1765 | 4,016 |
-| 10 | = | `GPT-6.1 Sol (Max)` | openai | Proprietary | 1749 | 1741–1757 | 8,041 |
+| 1 | 🆕 | `GPT-6.3 Astra (Max)` | openai | Proprietary | 1942 | 1923–1962 | 1,875 |
+| 2 | ▼1 | `Claude Opus 5.5 (Max)` | anthropic | Proprietary | 1819 | 1809–1828 | 6,453 |
+| 3 | ▼1 | `Claude Fable 5.2 (xHigh)` | anthropic | Proprietary | 1818 | 1805–1830 | 3,433 |
+| 4 | ▼1 | `GPT-6.2 Astra (Max)` | openai | Proprietary | 1777 | 1766–1788 | 4,273 |
+| 5 | ▼1 | `Claude Sonnet 5.5 (xHigh)` | anthropic | Proprietary | 1771 | 1763–1779 | 8,650 |
+| 6 | ▼1 | `GPT-6 Astra (Max)` | openai | Proprietary | 1766 | 1759–1774 | 11,196 |
+| 7 | ▼1 | `Gemini 4 Neon (xHigh)` | google | Proprietary | 1759 | 1749–1769 | 4,846 |
+| 8 | ▼1 | `Gemini 4 Carbon (High)` | google | Proprietary | 1757 | 1747–1767 | 5,014 |
+| 9 | 🆕 | `Gemini Helium (xHigh)` | google | Proprietary | 1755 | 1741–1769 | 3,062 |
+| 10 | ▼2 | `GPT-6.2 Sol (Max)` | openai | Proprietary | 1755 | 1744–1766 | 4,300 |
 
-Best open-weight model: `MiniMax-M4` (minimax, MiniMax Community License) at #13 with 1733.
+Best open-weight model: `DeepSeek-V4.1-Flash-20261214 (Max)` (deepseek, MIT) at #18 with 1710.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="charts/webdev-frontier-dark.png"><img alt="WebDev Arena frontier race chart" src="charts/webdev-frontier.png"></picture>
 
